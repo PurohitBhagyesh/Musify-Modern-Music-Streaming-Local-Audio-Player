@@ -1,126 +1,49 @@
-🎵 Musify – Modern Web Music Player
+# Musify
 
-Musify is a modern web-based music player designed with a clean glassmorphism interface and responsive layout. Users can upload, organize, search, favorite, and play local audio files directly within the browser.
+Musify is a responsive, browser-based player for local audio files. It includes a searchable library, favorites, playback controls, keyboard shortcuts, and a glassmorphism interface. It is built with HTML, CSS, and vanilla JavaScript.
 
-Built using HTML, CSS, and JavaScript, Musify demonstrates modern front-end development concepts including responsive design, audio handling, local storage, and interactive UI components.
+## Contents
 
-Whether you’re looking for a personal music player or a front-end portfolio project, Musify provides a solid foundation with an elegant user experience.
+- [Features](#features)
+- [Run locally](#run-locally)
+- [Live demo](#live-demo)
+- [Built with](#built-with)
+- [Developer](#developer)
 
-Features
+## Features
 
-🎵 Music Library
+- Add and play audio files from your device.
+- Search the library and switch between all tracks and favorites.
+- Use play/pause, previous/next, seek, volume, and mute controls.
+- Navigate playback with keyboard shortcuts: `Space`, arrow keys, `M`, `N`, and `P`.
+- Save favorites in browser local storage.
+- Use the responsive layout on desktop, tablet, and mobile.
 
-* Upload local audio files
-* Dynamic music library management
-* Song listing with metadata
-* Delete tracks with automatic memory cleanup (revoking object URLs)
+## Run locally
 
-🔍 Search System
+Musify is a static front-end project and does not require a package install or build step. From the repository root, run:
 
-* Search songs instantly
-* Filter music library (All vs. Favorites)
-* Fast and responsive results with helpful empty-state feedback
+```sh
+python3 -m http.server 8000
+```
 
-❤️ Favorites
+Open [http://localhost:8000](http://localhost:8000) to load `index.html`. Add audio files through the app; media playback is handled by the browser.
 
-* Add songs to favorites
-* Manage favorite tracks
-* Quick access to saved music synchronized via LocalStorage
+## Live demo
 
-⏯️ Music Controls
+[Open Musify](https://musifyvibe.netlify.app)
 
-* Play / Pause (toggle directly from player or list item)
-* Previous Track & Next Track
-* Seek Progress Bar with live time updates
-* Volume Control with mute toggle
-* Audio error handling for unplayable or corrupt audio
+## Built with
 
-⌨️ Keyboard Shortcuts
+- HTML5
+- CSS3
+- JavaScript
+- HTML Audio, Local Storage, File Reader, and URL APIs
 
-* `Space`: Play / Pause toggle
-* `ArrowLeft`: Seek backward 5 seconds
-* `ArrowRight`: Seek forward 5 seconds
-* `ArrowUp`: Increase volume (+5%)
-* `ArrowDown`: Decrease volume (-5%)
-* `M`: Toggle mute
-* `N`: Next track
-* `P`: Previous track
-
-🎨 Modern UI
-
-* Glassmorphism design
-* Spinning vinyl disc and album art playback animation
-* Blurred background effects
-* Smooth animations and hover states
-* Professional layout
-
-📱 Fully Responsive
-
-* Desktop Support
-* Tablet Support
-* Mobile Support
-
-⚡ Performance
-
-* Lightweight
-* Fast loading
-* Pure front-end architecture with zero external runtime dependencies
-
-Technologies Used
-
-Frontend
-
-* HTML5
-* CSS3
-* JavaScript (ES6)
-
-Design Techniques
-
-* Glassmorphism
-* Flexbox
-* CSS Grid
-* Responsive Design
-* CSS Animations & Keyframes
-* Backdrop Filters
-
-Browser APIs
-
-* HTML Audio API
-* Local Storage API
-* File Reader & URL Object APIs
-* DOM Manipulation
-
-Key Highlights
-
-✅ Modern Music Player Interface
-
-✅ Responsive Web Design
-
-✅ Local Audio Playback & Memory Management
-
-✅ Upload Music Functionality
-
-✅ Search & Filter Songs
-
-✅ Favorites System with LocalStorage Sync
-
-✅ Keyboard Shortcuts Navigation
-
-✅ Smooth User Experience
-
-✅ Clean Code Structure
-
-✅ Beginner-Friendly Project
-
-✅ Portfolio Ready
-
-If you want to check the website visit: https://musifyvibe.netlify.app
-
-Developer:
+## Developer
 
 Bhagyesh Purohit
 
-* GitHub:   https://github.com/PurohitBhagyesh
-* LinkedIn:  https://www.linkedin.com/in/purohit-bhagyesh-193766413/
-* Instagram: https://www.instagram.com/bhagyeshpurohit23/   
-* Email: Purohitunofficialbhagyesh@gmail.com
+- [GitHub](https://github.com/PurohitBhagyesh)
+- [LinkedIn](https://www.linkedin.com/in/bhagyesh-purohit-193766413/)
+- [Instagram](https://www.instagram.com/bhagyeshpurohit23/)
